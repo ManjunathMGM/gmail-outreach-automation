@@ -67,6 +67,8 @@ It keeps things structured while still giving you control.
 - Gmail has daily sending limits, so avoid sending very large volumes at once.
 - The follow-up system is intentionally split into two steps. First create drafts, then send them. This reduces Gmail throttling and avoids sending large volumes in one run.
 - You can modify the scripts however you want.
+- All scripts log their activity (emails processed, sent, skipped, errors). You can view this in Apps Script under Execution log.
+- You can also add buttons inside Google Sheets to run these scripts instead of opening Apps Script each time. The downside is you won’t see logs and accidental clicks can trigger the script. Choose whichever workflow works better for you.
 
 Note:
 
@@ -86,11 +88,11 @@ If you know a better way to fix this logic, feel free to suggest improvements.
 
 1. Open a Google Sheet  
 2. Go to Extensions → Apps Script  
-3. Paste one of the scripts  
-4. Replace:
+3. Paste the script you want to use  
+4. Replace the placeholders like:
    - sheet name  
    - Gmail draft subject  
-   - follow-up message (if applicable)  
+   - follow-up message 
 5. Click Run  
 6. Grant permissions when Google asks  
 

@@ -1,6 +1,6 @@
 # Gmail Outreach Automation (Google Apps Script)
 
-A simple outreach automation setup built using Google Sheets, Gmail, and Google Apps Script. I built this because I didn’t want to rely on external tools or extensions that are either paid or too rigid when free. So I decided to automate my own manual outreach work, which gets repetitive and honestly quite annoying to do every day.
+A simple outreach automation setup built using Google Sheets, Gmail, and Google Apps Script. I built this because I didn’t want to rely on external tools or extensions that are either paid or too rigid when free. So I decided to automate my own manual outreach work, which gets repetitive and honestly annoying to do every day.
 
 ---
 
@@ -64,8 +64,8 @@ It keeps things structured while still giving you control.
 ## Important Notes
 
 - Replace all placeholder values before running the scripts.
-- Gmail has daily sending limits, so do not go extreme.
-- The follow-up system is intentionally split into two steps - First create drafts, then send them. This reduces Gmail throttling and avoids sending large volumes in one run.
+- Gmail has daily sending limits, so avoid sending very large volumes at once.
+- The follow-up system is intentionally split into two steps. First create drafts, then send them. This reduces Gmail throttling and avoids sending large volumes in one run.
 - You can modify the scripts however you want.
 
 Note:
